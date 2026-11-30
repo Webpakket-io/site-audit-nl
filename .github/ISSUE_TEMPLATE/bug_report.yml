@@ -1,0 +1,47 @@
+name: Bug report
+description: Something does not work as expected / Iets werkt niet zoals verwacht
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please do not paste reports of client sites that contain private data.
+        Bedankt voor je melding! Plak geen rapporten van klantsites met privégegevens.
+  - type: input
+    id: version
+    attributes:
+      label: site-audit-nl version
+      description: Output of `npx site-audit-nl --version`
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version and OS
+      placeholder: Node 22.11, macOS 15
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: npx site-audit-nl https://voorbeeld.nl --format html --out rapport.html
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / Wat gebeurde er?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? / Wat verwachtte je?
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Relevant output
+      render: text

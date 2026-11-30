@@ -1,0 +1,13 @@
+{
+  "soft404": true,
+  "redirects": {
+    "/redirect-a": [
+      301,
+      "/redirect-b"
+    ],
+    "/redirect-b": [
+      302,
+      "/final/"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest a new check or improvement / Stel een nieuwe controle of verbetering voor
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve? / Welk probleem lost dit op?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal / Voorstel
+      description: For a new check, include the suggested level (error, warning or info) and why.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / Overwogen alternatieven

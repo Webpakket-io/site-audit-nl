@@ -1,0 +1,67 @@
+{
+  "name": "site-audit-nl",
+  "version": "0.1.0",
+  "description": "Technical SEO audit for a whole website from the command line: robots.txt, sitemaps, per-page checks, site-wide checks and optional Lighthouse. Reports in HTML, JSON or Markdown, in Dutch or English.",
+  "type": "module",
+  "bin": {
+    "site-audit-nl": "bin/site-audit-nl.js"
+  },
+  "exports": {
+    ".": "./src/audit.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "docs/schema.md",
+    "README.md",
+    "README.nl.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "node scripts/lint.js",
+    "start": "node bin/site-audit-nl.js"
+  },
+  "keywords": [
+    "seo",
+    "audit",
+    "seo-audit",
+    "technical-seo",
+    "sitemap",
+    "robots.txt",
+    "lighthouse",
+    "crawler",
+    "cli",
+    "nederlands",
+    "website"
+  ],
+  "author": "WebPakket.io (https://webpakket.io)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Webpakket-io/site-audit-nl.git"
+  },
+  "homepage": "https://github.com/Webpakket-io/site-audit-nl#readme",
+  "bugs": {
+    "url": "https://github.com/Webpakket-io/site-audit-nl/issues"
+  },
+  "dependencies": {
+    "node-html-parser": "^9.0.7"
+  },
+  "peerDependencies": {
+    "chrome-launcher": ">=1.0.0",
+    "lighthouse": ">=12.0.0"
+  },
+  "peerDependenciesMeta": {
+    "chrome-launcher": {
+      "optional": true
+    },
+    "lighthouse": {
+      "optional": true
+    }
+  }
+}
